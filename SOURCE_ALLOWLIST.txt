@@ -1,0 +1,17 @@
+.gitignore
+HACKMAS_README.md
+README.md
+EVIDENCE.md
+JUDGE_REPLAY_REVIEW.md
+sprite_sentinel.py
+sentinel_digest.py
+pocket_voice.py
+index.html
+judge_demo.py
+judge_demo.html
+test_sentinel_digest.py
+test_relay.py
+test_judge_demo.py
+browser_check.py
+judge_browser_check.py
+SOURCE_ALLOWLIST.txt
